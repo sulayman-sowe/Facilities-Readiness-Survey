@@ -1,0 +1,5 @@
+"Exposure","Outcome","n","within_exposure_percent"
+"No","No",70,40.5
+"Yes","No",219,49.1
+"No","Yes",103,59.5
+"Yes","Yes",227,50.9

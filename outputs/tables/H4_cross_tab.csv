@@ -1,0 +1,5 @@
+"Exposure","Outcome","n","within_exposure_percent"
+"No","High",99,37.4
+"Yes","High",109,30.8
+"No","Low",166,62.6
+"Yes","Low",245,69.2
